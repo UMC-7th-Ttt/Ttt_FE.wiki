@@ -1,17 +1,12 @@
 ## Commit convention
 
-**type: Subject**
+```bash
+type: Subject
 
-**body**
+body
 
-**footer**
-
-* 제목은 최대 50글자까지 아래에 작성: ex) Feat: Add Key mapping  
-
-* 본문은 아래에 작성  
-
-* 꼬릿말은 아래에 작성
-  - ex) Github issue #23 
+footer
+```
 
 ## Type
 
@@ -31,6 +26,7 @@
 
 ## Subject
 
+* 제목은 최대 50글자까지 작성: ex) Feat: Add Key mapping  
 * 제목 첫 글자를 대문자로  
 * 제목은 명령문으로  
 * 제목 끝에 마침표(.) 금지  
@@ -38,10 +34,10 @@
 * 본문은 "어떻게" 보다 "무엇을", "왜"를 설명한다.  
 * 본문에 여러줄의 메시지를 작성할 땐 "-"로 구분 
 
-ex)
-Fixed --> Fix   
-Added --> Add   
-Modified --> Modify   
+> ex)
+> Fixed --> Fix   
+> Added --> Add   
+> Modified --> Modify   
 
 ## Body
 
@@ -61,5 +57,4 @@ Modified --> Modify
   - Ref: 참고할 이슈가 있을 때 사용
   - Related to: 해당 커밋에 관련된 이슈번호 (아직 해결되지 않은 경우)
 
-ex) 
-Fixes: #45 Related to: #34, #23
+> ex) Fixes: #45 Related to: #34, #23
