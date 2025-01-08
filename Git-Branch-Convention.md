@@ -9,7 +9,7 @@
 
 ***
 
-# 사용 전략
+# Branch Convention
 
 **1. 새로운 branch는 항상 main branch에서 생성**
 
